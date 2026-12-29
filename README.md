@@ -27,3 +27,7 @@ A Welzin editor checks the source. We may edit the wording, ask a question or sa
 Accepted suggestions go live on welzin.ai/woss.
 
 Please be kind and stay on topic. To ask for something to be corrected or removed, open an issue and say what and why.
+
+## Licence
+
+[MIT](LICENSE)
