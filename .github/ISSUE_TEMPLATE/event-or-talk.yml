@@ -1,0 +1,56 @@
+name: Suggest an event or talk
+description: A Linux Foundation, CNCF or community event for the calendar.
+title: "Event: "
+labels: ["event"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Event name
+    validations:
+      required: true
+  - type: input
+    id: start
+    attributes:
+      label: First day
+      placeholder: "2027-03-15"
+    validations:
+      required: true
+  - type: input
+    id: end
+    attributes:
+      label: Last day
+      description: Same as the first day for a one-day event.
+      placeholder: "2027-03-18"
+    validations:
+      required: true
+  - type: input
+    id: place
+    attributes:
+      label: City and country, or "Virtual"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official event page
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: cfp
+    attributes:
+      label: Talk submission deadline
+      description: Only if you read it on the event's own submission page. Leave empty if you are not sure.
+      placeholder: "2027-01-10"
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: I read the dates on the official page.
+          required: true

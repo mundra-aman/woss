@@ -1,0 +1,50 @@
+name: Suggest a timeline moment
+description: A talk, post, paper, release or event that shaped cloud native.
+title: "Timeline: "
+labels: ["timeline"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Title
+      description: The talk, post or release, as its author named it.
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Month and year
+      placeholder: June 2014
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type
+      options: [Video, Article, Blog, Post on X, Release, Event, Paper]
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link to the original source
+      description: The first publication, not a copy. For a video, the official YouTube link.
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Why it mattered
+      description: Two or three plain sentences, in your own words.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: I opened the link and checked the date.
+          required: true
+        - label: I wrote this text myself, and Welzin may edit and publish it.
+          required: true
